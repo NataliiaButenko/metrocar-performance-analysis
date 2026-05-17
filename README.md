@@ -1,5 +1,9 @@
 # Metrocar: Performance & Growth Strategy
 
+**Author:** Nataliia Butenko  
+**Completed:** January 2026  
+**Tools:** SQL, Power BI, Google Sheets
+
 ## Overview
 Comprehensive analysis of Metrocar's operational and financial performance, 
 identifying key bottlenecks and providing actionable recommendations 
@@ -37,6 +41,3 @@ to recover $220K in monthly lost revenue.
 
 ## Report
 Full analysis available in PDF: `Metrocar_Performance_Analysis.pdf`
-
-## Author
-Nataliia Butenko
